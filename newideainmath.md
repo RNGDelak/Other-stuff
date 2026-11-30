@@ -16,6 +16,7 @@ Strength (Lean 4 with standard axioms of CIC) <= 439
 
 Instead of using proof theoretic ordinal, we use Turing machines.
 
+sb in aperio and googology sever
 some property that is derived from the definition 
 
 - if Strength (A) = N then all Turing machines with length less than N is probable in A
@@ -23,3 +24,12 @@ some property that is derived from the definition
 this is crucial, since combining with kolmogorov complexity could result in sth cool, that I haven't try
 
 - knowing the exact strength of 2 system (or at least, Thier bounds sufficiently) can declare with one is stronger.
+
+well this a dead end since someone pointed out the weakness 
+
+
+sure I guess, but
+
+(a) due to the way that these independent TMs are constructed, this is more a measure of how complex the axioms of a theory are to write down than how strong they are
+and
+(b) the scale given by PTO is more "fine grained"
