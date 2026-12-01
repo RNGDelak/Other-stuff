@@ -33,3 +33,19 @@ sure I guess, but
 (a) due to the way that these independent TMs are constructed, this is more a measure of how complex the axioms of a theory are to write down than how strong they are
 and
 (b) the scale given by PTO is more "fine grained"
+
+# 2. What if we consider the black hole not to be infinitely dense, but finitely?
+
+as we imagine a star collapse, we noticed it's core, being denser, and denser
+
+up to a point, it so dense that the gravitational force is strong enough to keep light inside, and the relativity take part in.
+
+as it apper, a round black ring, start to grow sublinear.
+
+not all the information is disappeared, it just being trapped inside it's own gravitational ring, in such a matter state that no one ever know.
+
+in such that we could explain why, but we need a practical evidence, because everything still lying on papers 
+
+# 3. Polynomials and the dimensions of universes
+
+it a good idea to think of universe with degree of a polynomial 
