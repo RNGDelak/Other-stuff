@@ -53,3 +53,5 @@ it a good idea to think of universe with degree of a polynomial
 # 4. Time theory
 
 theory study the transformation of a mathematical object with varible t
+
+p/s: it actually Dynamical Systems Theory
