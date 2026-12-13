@@ -49,3 +49,7 @@ in such that we could explain why, but we need a practical evidence, because eve
 # 3. Polynomials and the dimensions of universes
 
 it a good idea to think of universe with degree of a polynomial 
+
+# 4. Time theory
+
+theory study the transformation of a mathematical object with varible t
